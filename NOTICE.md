@@ -1,0 +1,2 @@
+# Notice
+Independent experimental tool; not affiliated with or endorsed by musicLine or its developer. Third-party names are used only to describe compatibility. No original APK, source code, logos, soundfonts, songs, or user project samples are distributed. Only load material you are authorized to use.

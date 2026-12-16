@@ -1,0 +1,2 @@
+# Privacy
+The application reads selected files locally in browser memory and does not transmit them or use analytics, cookies, or accounts. Hosting providers may process ordinary request metadata under their own policies. Closing or reloading the page clears the loaded song from application memory.
